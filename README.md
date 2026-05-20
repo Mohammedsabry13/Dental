@@ -10,6 +10,9 @@ A clean, modern, and fully responsive dental clinic website for **Dentia**, offe
 - **Inter** — Google Fonts modern typography
 - **Vanilla JavaScript** — hero slider, navbar scroll behavior
 
+⚠️ This template was originally created by Mohammed Sabry
+credit is required: github.com/Mohammedsabry13
+
 ## ✨ Features
 
 - **Hero background slider** — auto-advancing fullscreen background image slider with overlay

@@ -1,4 +1,9 @@
 
+
+// Licensed under the MIT License.
+// Credit required: Mohammed Sabry
+// Source: github.com/Mohammedsabry13
+//
 // Navbar scroll effect
 window.addEventListener('scroll', function() {
     const navbar = document.getElementById('mainNavbar');
